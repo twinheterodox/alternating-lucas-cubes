@@ -1,5 +1,7 @@
 # The alternating sum of reciprocal Fibonacci cubes is irrational
 
+The maintained edition is in [lambert-series-and-recurrences/alternating-lucas-cubes](https://github.com/twinheterodox/lambert-series-and-recurrences/tree/main/alternating-lucas-cubes). [Read the paper](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/main/alternating-lucas-cubes/output/pdf/alternating-lucas-cubes.pdf) or open the collection for its source and verification files.
+
 **twinheterodox · 18 November 2026 · Number theory**
 
 The alternating sum of the reciprocal cubes of the Fibonacci numbers is irrational. The theorem holds for the first-kind Lucas sequence of every real quadratic unit greater than one, including the Pell sequence. If one retains the terms with indices $k,2k,3k,\ldots$ and alternates their signs with the new index, the sum is irrational for each fixed positive integer $k$.
